@@ -1,0 +1,15 @@
+# Simulation output
+*.vcd
+alu_sim
+simulation/alu_sim
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# Editor settings
+.vscode/
+
+# Operating system files
+.DS_Store
