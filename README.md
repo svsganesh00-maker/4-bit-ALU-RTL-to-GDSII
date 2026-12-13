@@ -125,15 +125,6 @@ Open the waveform:
 gtkwave alu_4bit.vcd
 ```
 
-In GTKWave, add `A`, `B`, `S`, `Y` and `Cout` from the testbench hierarchy, then use **Zoom Fit** to view the complete simulation.
-
-> If your source files are stored in `rtl/` and `testbench/` instead of the project root, compile with:
->
-> ```bash
-> iverilog -g2012 -o simulation/alu_sim rtl/alu_4bit.v testbench/alu_4bit_tb.v
-> vvp simulation/alu_sim
-> ```
-
 ## 7. Synthesis and Physical-Design Artifacts
 
 The screenshots show the following generated or collected artifacts:
@@ -149,8 +140,6 @@ The displayed STA output includes:
 - Hold violation count: `0`
 - Finish critical path delay: `2.5734`
 - Finish critical path slack: `6.4266`
-
-The screenshots do not clearly establish the timing units or the complete constraint context. Do not compare these numbers with another design until the clock period, units, constraints and report source are confirmed.
 
 The detailed-routing log also shows a final iteration with zero reported DRT violations and zero antenna, net and pin violations. Earlier iterations displayed non-zero violation counts. The log includes warnings about unsupported `LEF58_ENCLOSURE` entries and a virtual clock that could not be propagated. These warnings and the final reports should be reviewed before describing the layout as signoff-clean.
 
@@ -222,7 +211,3 @@ The final layout was viewed using KLayout.
 **Domain:** VLSI Design  
 **HDL:** Verilog  
 **Platform:** Sky130HD (physical-design flow)
-
----
-
-*Documentation note: This README is based on the project screenshots supplied during the session. Review the actual RTL, testbench, SDC, scripts and complete reports before treating every implementation or physical-design detail as independently verified.*
