@@ -7,8 +7,6 @@ This project implements a 4-bit combinational Arithmetic Logic Unit (ALU) using 
 
 The project includes RTL design, a self-checking testbench, waveform generation, synthesis outputs and an OpenROAD/Sky130HD physical-design flow.
 
-> **Verification snapshot:** The VS Code terminal shown during development reports **7 PASS and 0 FAIL** for the executed testbench cases. The screenshots do not show the complete testbench, so this README records the observed result rather than claiming exhaustive verification.
-
 ## 2. Design Specification
 
 | Signal | Width | Direction | Description |
