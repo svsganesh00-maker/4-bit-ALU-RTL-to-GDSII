@@ -17,8 +17,6 @@ The project includes RTL design, a self-checking testbench, waveform generation,
 | `Y` | 4 bits | Output | ALU result |
 | `Cout` | 1 bit | Output | Addition carry output |
 
-The RTL shown in the project screenshot uses combinational logic (`always @(*)`) and a `case` statement to select the operation.
-
 ## 3. Operation Table
 
 | `S` | Operation | Function |
@@ -31,11 +29,7 @@ The RTL shown in the project screenshot uses combinational logic (`always @(*)`)
 | `101` | NOT | `Y = ~A` |
 | Other values | Default | `Y = 4'b0000`, `Cout = 1'b0` |
 
-**Carry/borrow note:** In the visible RTL, `Cout` is explicitly assigned from the addition operation. Subtraction assigns only `Y`; therefore, `Cout` should not be interpreted as a subtraction borrow flag.
-
 ## 4. Repository Structure
-
-The following tree consolidates the folders and files visible in the project screenshots. It represents the observed project layout; generated files may differ if the flow is rerun.
 
 ```text
 01_4bit_ALU/
@@ -79,8 +73,6 @@ The following tree consolidates the folders and files visible in the project scr
     ├── 6_finish.rpt
     └── drc_summary.txt
 ```
-
-Some files appear both at the project root and inside organized subfolders in the screenshots. Before publishing, choose one canonical copy for each source file and remove duplicate or stale generated copies only after confirming they are not used by scripts.
 
 ## 5. Tools and Technologies
 
