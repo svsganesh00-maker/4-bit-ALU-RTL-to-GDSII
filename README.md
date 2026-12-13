@@ -197,14 +197,12 @@ The final layout was viewed using KLayout.
 
 ## 10. Future Improvements
 
-- Add subtraction borrow output if required by the design specification.
-- Expand the self-checking testbench to cover boundary values and all relevant selector values.
-- Add a clear operation table and test-case table to the verification report.
-- Keep RTL, testbench, simulation, synthesis, physical-design and report files in separate folders.
-- Re-run synthesis and physical design after any RTL change.
-- Confirm timing units, clock constraints and final DRC results.
-- Add screenshots of the RTL, waveform, simulation summary and physical-design results to the project documentation.
-
+- Extend the ALU to support 8-bit and 16-bit operations.
+- Add more arithmetic and logical operations.
+- Implement additional status flags such as Zero, Carry and Overflow.
+- Improve the Verilog testbench with more test cases.
+- Explore further optimisation in power, performance and area (PPA).
+  
 ## 11. Author
 
 **Project:** 4-Bit ALU
