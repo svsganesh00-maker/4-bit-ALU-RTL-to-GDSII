@@ -168,8 +168,6 @@ The detailed-routing log also shows a final iteration with zero reported DRT vio
 
 ### B. Synthesis and physical-design flow
 
-The screenshots show that an OpenROAD flow was run using the Sky130HD ALU design configuration. They do not show the exact launch command or complete configuration files. Use the same flow setup and configuration that generated the existing reports; do not assume that the example RTL simulation commands launch the physical-design flow.
-
 After rerunning the flow:
 1. Confirm that synthesis completes.
 2. Inspect the synthesis report.
@@ -220,7 +218,7 @@ The final layout was viewed using KLayout.
 
 ## 11. Author
 
-**Project:** 4-Bit Arithmetic Logic Unit  
+**Project:** 4-Bit ALU
 **Domain:** VLSI Design  
 **HDL:** Verilog  
 **Platform:** Sky130HD (physical-design flow)
